@@ -1,19 +1,19 @@
 Origin: AzulDB
 Label: AzulDB
 Codename: trixie
-Date: Tue, 15 Dec 2026 21:12:45 UTC
+Date: Tue, 15 Dec 2026 22:13:57 UTC
 Architectures: amd64
 Components: main
 Description: AzulDB packages for Debian 13
 MD5Sum:
- d41d8cd98f00b204e9800998ecf8427e 0 main/binary-amd64/Packages
- 7029066c27ac6f5ef18d660d5741979a 20 main/binary-amd64/Packages.gz
+ 8f9e46efe7675a140d81a3e7864bb3a5 793 main/binary-amd64/Packages
+ 9b99db3fd2a6943997d32ecd4fd3048a 532 main/binary-amd64/Packages.gz
  c8d976f4b70e81f575dd1d61a9f8effe 108 main/binary-amd64/Release
 SHA1:
- da39a3ee5e6b4b0d3255bfef95601890afd80709 0 main/binary-amd64/Packages
- 46c6643f07aa7f6bfe7118de926b86defc5087c4 20 main/binary-amd64/Packages.gz
+ 3f4af4a2b9f3d9c1a49897b740b1be249e049031 793 main/binary-amd64/Packages
+ 0ec9207960e50467ef5bccb864f37c9110ba5a96 532 main/binary-amd64/Packages.gz
  8b325172dc1df2228305d4da875fd10f10911f3c 108 main/binary-amd64/Release
 SHA256:
- e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855 0 main/binary-amd64/Packages
- 59869db34853933b239f1e2219cf7d431da006aa919635478511fabbfc8849d2 20 main/binary-amd64/Packages.gz
+ f76ba3517302c3ea0529c75ed8145788c280539d3a7f71e01f7a14a4125b846b 793 main/binary-amd64/Packages
+ 3f4569d6183a0e4caa20a4297410f9b265587ffe291a2f9e2c4296ff1898298c 532 main/binary-amd64/Packages.gz
  5cf65ae4bfdb3d78dbaae18d3608afee3e4e33f00bb82e69ee8afedfd65e3cf3 108 main/binary-amd64/Release
