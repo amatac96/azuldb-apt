@@ -1,0 +1,5 @@
+Component: main
+Origin: AzulDB
+Label: AzulDB
+Architecture: amd64
+Description: AzulDB packages for Debian 13

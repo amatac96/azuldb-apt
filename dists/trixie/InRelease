@@ -1,0 +1,38 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Origin: AzulDB
+Label: AzulDB
+Codename: trixie
+Date: Tue, 15 Dec 2026 21:12:45 UTC
+Architectures: amd64
+Components: main
+Description: AzulDB packages for Debian 13
+MD5Sum:
+ d41d8cd98f00b204e9800998ecf8427e 0 main/binary-amd64/Packages
+ 7029066c27ac6f5ef18d660d5741979a 20 main/binary-amd64/Packages.gz
+ c8d976f4b70e81f575dd1d61a9f8effe 108 main/binary-amd64/Release
+SHA1:
+ da39a3ee5e6b4b0d3255bfef95601890afd80709 0 main/binary-amd64/Packages
+ 46c6643f07aa7f6bfe7118de926b86defc5087c4 20 main/binary-amd64/Packages.gz
+ 8b325172dc1df2228305d4da875fd10f10911f3c 108 main/binary-amd64/Release
+SHA256:
+ e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855 0 main/binary-amd64/Packages
+ 59869db34853933b239f1e2219cf7d431da006aa919635478511fabbfc8849d2 20 main/binary-amd64/Packages.gz
+ 5cf65ae4bfdb3d78dbaae18d3608afee3e4e33f00bb82e69ee8afedfd65e3cf3 108 main/binary-amd64/Release
+-----BEGIN PGP SIGNATURE-----
+
+iQIzBAEBCgAdFiEEbKFldkCKc8Phz2cWuRC9etpux8IFAmshrU0ACgkQuRC9etpu
+x8KhQw/+M+LxFai5lyEJhRmu1iSnzVGxInyw56kfFyfwupPHMI93AZNYmBfMQwZD
+sVFTVC6/49t0Yp8CoHGTkdq8Zv65t6S/814AcJZ1+Ivqxd0mv8JLqzCiSvLT99Iz
+BB7ngJKUUNKip0o0c8+SWNRA+W5Ki2z6BiC+7qWDRLf8ds+43UmfQ6Zk3AUggunL
+SXjbNMnMO3/sDMyoSOrKVQlf7RLpL//bM3ZHSSGt+rpx+dEJYrjvW6ISXC9w62Ot
+sgTNLD9QisjTalPk68ByY1YEzmDhKvj2XDLJKqh0dcMWk4A3LapT0hXWBqaVqkL7
+2dTWvxG8Z4N+SCLyY2rsfeR7Ya2U/KNjphDLtGwgdn+ch62Grh2wI+fC3ceGgwrG
+Qb6VIgbqF9kyJNfZvcyd6/DMuVHa8DQKBQK9pUcI07oG0U363PspAI4h+2NxJyQc
+9Cq4bBSsq9xgr0pYDSrRT2dw1dn0ID1LC5Xu9XtLPVY39TtIHFbhIL7uBKUK6PPu
+e4UsS7AE3BPv3+sd5nOiyMB2s7d7dw6hXdMJ5jCKJkkQ9z2OlXyvjuy0y9MNOfpe
+HIBPhTq3S/qVt8Mi5DtLZSnB2iabVmQ2yCqfl48VNf66HmRlGGj/RUwiWPErB1M8
+Gj5n5o/BycCv+WKhKcbNCSQ6opXnppIqTRU9H+h3T4blPCCxikA=
+=ETiT
+-----END PGP SIGNATURE-----

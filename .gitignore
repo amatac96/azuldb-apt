@@ -1,0 +1,5 @@
+# Llaves privadas: NUNCA a GitHub
+*.asc
+*PRIVATE*
+gnupg/
+private-keys-v1.d/
