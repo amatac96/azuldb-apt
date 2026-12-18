@@ -4,35 +4,35 @@ Hash: SHA512
 Origin: AzulDB
 Label: AzulDB
 Codename: trixie
-Date: Tue, 15 Dec 2026 22:13:57 UTC
+Date: Fri, 18 Dec 2026 14:07:30 UTC
 Architectures: amd64
 Components: main
 Description: AzulDB packages for Debian 13
 MD5Sum:
- 8f9e46efe7675a140d81a3e7864bb3a5 793 main/binary-amd64/Packages
- 9b99db3fd2a6943997d32ecd4fd3048a 532 main/binary-amd64/Packages.gz
+ 3bf2bc32b80f59581ea49ef5bb6dc4f0 793 main/binary-amd64/Packages
+ cff66ec7d03ac144a4a14ef114dd6312 533 main/binary-amd64/Packages.gz
  c8d976f4b70e81f575dd1d61a9f8effe 108 main/binary-amd64/Release
 SHA1:
- 3f4af4a2b9f3d9c1a49897b740b1be249e049031 793 main/binary-amd64/Packages
- 0ec9207960e50467ef5bccb864f37c9110ba5a96 532 main/binary-amd64/Packages.gz
+ 2874e95f73e5dfd6c69101ad0320343022e740cf 793 main/binary-amd64/Packages
+ 0bfe96b947dfc393999818ad7214b839a64edfe5 533 main/binary-amd64/Packages.gz
  8b325172dc1df2228305d4da875fd10f10911f3c 108 main/binary-amd64/Release
 SHA256:
- f76ba3517302c3ea0529c75ed8145788c280539d3a7f71e01f7a14a4125b846b 793 main/binary-amd64/Packages
- 3f4569d6183a0e4caa20a4297410f9b265587ffe291a2f9e2c4296ff1898298c 532 main/binary-amd64/Packages.gz
+ abf7c7b68cc77a08dc80937d84e45509ff33f784fe563c0decdf0c257b98c7cd 793 main/binary-amd64/Packages
+ 0b76f0f83ef89fc52ddd1537be45008509e625b6d237ed55f13031f1ad18dc2a 533 main/binary-amd64/Packages.gz
  5cf65ae4bfdb3d78dbaae18d3608afee3e4e33f00bb82e69ee8afedfd65e3cf3 108 main/binary-amd64/Release
 -----BEGIN PGP SIGNATURE-----
 
-iQIzBAEBCgAdFiEEbKFldkCKc8Phz2cWuRC9etpux8IFAmshu6UACgkQuRC9etpu
-x8JbfRAApX2NCP2iTDJ8445XJosZQAqyCPw4TuDo8343+X9dMEybJRKUxYHgZ3/d
-YAfzCPoO3JzauTIWVt/RQHHr47DV/i+5HUmhHNppbcG2FfEsdzs1NWP0dZQbH37t
-zDD8X5kuHfnQNUPnczNeQjPs/vTgRRWUdnyOT7HQiAV4b7b8oN+8OCh+VqGIMjkW
-T8IRkF0Sz3R17ATzJ6briKTLtPCp5ljrSfoZ1MDCbwIW5FObR7YQ6mAW/jw0a//F
-N6UnxfuPm6jG3ReHIAhj9zWQzfD6neKMQXx8mf5wRLQNN7j4C74kIeJyIVYg30XT
-bH81MAYkcqujWhA2BgF58wDNPzK87DBUYn2aNMJOqQRwBMtRv6BrO9qLdSUhoNKl
-jTxbIcvUc/m5aEKTB6hZintxGEx0C4gi8MqvX/H1yfCelX+q26AqAGwAD/uqgJfp
-kApFcJzEwqRCNaDiJdJT+WrprKguy+o77VfvExsxPD/gKXSgMot7I1JmobCYyxK2
-gQHUvnhd0oVX/eKOuB/jr7bLLK7otW07nvDnLaD5hQxnFJGx/2vRCi5ZYucI45bM
-GuTyHoPl9OXth7lNBVL2KmwO5/jdvFUsC7FLRpTp9dHe80/JZCeeqIlITMYtvero
-rpfuHzie6B6oKfxXWwJzTGftwxzledy6aBDqgWUy/ntozcYyIJc=
-=6aE+
+iQIzBAEBCgAdFiEEbKFldkCKc8Phz2cWuRC9etpux8IFAmslPiIACgkQuRC9etpu
+x8Jg/w/7BzVfNwEB/McRLzzYzMb8l8tG4z34zKu/pp0WOpIriRiKsqHMtXdv7gdF
+8C/eZ1dieB0pXCf9ygmyE6jPFaU7KGhoEMivR8lmWG03CsF5fwKalmrSPZiJCoi9
+qd9DtXLo9zv8ET3dzl55X4FGa3R76VczXHIUjRSo+KJlnnkzJojCCRVwPpg0GN/k
+dJsFPxbf9SnCc2r9vmxxbVjv8v2ECg5AClywq0v+4bFo2vViD6TXTGZsJSueIOcR
+ZIZ8VX7YDZFpcotjaP/ZL4uQ4FzCZ+cSdafOXe2gPJE6ZuZkn/jpn+LpLuAmZqe2
+tFACIseSUgx4Lf3hZJXyB8JsrmJ8CLt8uTqQPytKKnVda7RVdZLi+njW9lvtf98I
+45wb2kADZ1n9/L60mVv+NIv2niCTR0E8Ih3B9taAT42y4yrs/XYqTrw4ES24KwDu
+w+Czmk7c9CNTScbh7NhTo1Xc+2Pklx5H0aJR3+f8v417OC8pchgHcZVtNvrcarK/
+gnjiz139Nw5j1B20qAnJQrl/lyCqCUw2qJtU2t32Cu4PaWFITZbN/aDryRa8LfIe
+Vp1XKI+ljtFrHyZGafZzd9sFj3Vdo1waocNJp9LGypAfUffUEUvByQC+5vms2vpJ
+37rUjF22AAD1u6Yt4c1YrVPtDcnipmc65lyRquK2abt1fIzIYFQ=
+=EnIy
 -----END PGP SIGNATURE-----

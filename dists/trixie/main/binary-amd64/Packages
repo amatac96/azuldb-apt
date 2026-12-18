@@ -1,5 +1,5 @@
 Package: azuldb
-Version: 2.0.0-1
+Version: 2.0.1-1
 Architecture: amd64
 Maintainer: AzulDB <amatac96@users.noreply.github.com>
 Installed-Size: 5312
@@ -8,11 +8,11 @@ Recommends: locales
 Homepage: https://amatac96.github.io/AzulDBweb/
 Priority: optional
 Section: database
-Filename: pool/main/a/azuldb/azuldb_2.0.0-1_amd64.deb
-Size: 1792436
-SHA256: 6ed2a8af3a88c9ae4abfa45a5b8deb109871492dde0c5d72124d18e9d6d392fd
-SHA1: c9339e4b0b64542e16f7e561147d72663c84a331
-MD5sum: 418e911703cfff3530a9734099fbc315
+Filename: pool/main/a/azuldb/azuldb_2.0.1-1_amd64.deb
+Size: 1793076
+SHA256: 7c217c84d2e63021bdf3c00f50abcc254a7f9292f4f8ea74e4fa0a1863995ff1
+SHA1: 689c0afa6f91482513df5d1c226bcad30c5eb1ab
+MD5sum: da58857a657ec93c3e87b0dea4c9af26
 Description: PostgreSQL database server ready to use
  AzulDB runs PostgreSQL 19 as the service azuldb, with its own data
  in /var/lib/azuldb and its settings in /etc/azuldb. It listens only on
